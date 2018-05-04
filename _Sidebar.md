@@ -5,7 +5,7 @@
 [home]: https://github.com/umbcsops/j--/wiki
 [errata]: https://github.com/umbcsops/j--/wiki/Errata
 
-# __j--__ Compiler
+# _j--_ Compiler
 * [Download][download]
 
 [download]: https://github.com/umbcsops/j--/releases
