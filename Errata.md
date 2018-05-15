@@ -21,6 +21,17 @@
    
    "In the second iteration (`i = 2, j = 1`), the rule ..."
 
+* _page 173_
+
+   The code `output.addClass(mods, "Square", "java/lang/Object", false);` is missing
+   the superInterfaces argument and the bullet point.
+
+   Should be - 
+
+   `output.addClass(mods, "Square", "java/lang/Object", null, false);` and
+   the bullet point change:
+   "`null` indicates that the class has no direct super interfaces, and"
+
 * _page 194_
 
    The do-while statement is missing a minus sign, which should be:
@@ -48,6 +59,14 @@
 
    "The method `hirToLir()` iterates through ..."
 
+* _page 253_
+
+   Algorithm 7.3 with the line `intervals[r].addOrExtendRange(blockFrom, blockRange);`
+
+   Should be - 
+
+   `intervals[r].addOrExtendRange(blockFrom, blockTo);`
+
 * _page 310_
 
    For memberDecl, `(void | type) <identiier> // method`
@@ -63,5 +82,16 @@
    Should be -
    
    `arrayInitializer ::= { [ variableInitializer {, variableInitializer} [,] ] }`
+
+* _page 326_
+
+   The Add Exception Handlers to Method section doesn't provide the details for
+   marking the catch blocks and finally block.
+
+   Should be -
+
+   "An exception handler to code a try-catch-finally block ... where `startLabel` marks
+   the beginning of where the exception handler should be active, `endLabel` marks the
+   end of where the exception handler should be active exclusively, ..."
 
 # **Old list**
