@@ -9,6 +9,7 @@
 
 # _j--_ Compiler
 * [Download][download]
+* [Bugs](https://github.com/umbcsops/j--/issues?utf8=%E2%9C%93&q=label%3A%22Type%3A+Bug%22+)
 * [Resources][resources]
 
 [download]: https://github.com/umbcsops/j--/releases
