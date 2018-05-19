@@ -1,6 +1,9 @@
 # Book
 * [Home][home]
 * [Errata][errata]
+* [Table of Contents](https://github.com/umbcsops/j--/wiki/pdfs/ToC.pdf)
+* [Preface](https://github.com/umbcsops/j--/wiki/pdfs/Preface.pdf)
+* [Chapter 1](https://github.com/umbcsops/j--/wiki/pdfs/Chapter-1.pdf)
 * [CRC Press](http://www.crcpress.com/product/isbn/9781439860885)
 * [Amazon](https://www.amazon.com/Introduction-Compiler-Construction-Java-World/dp/1439860882)
 
