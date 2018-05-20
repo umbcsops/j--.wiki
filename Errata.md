@@ -1,4 +1,19 @@
 # **New list**
+
+### Chapter 1: Compilation
+***
+
+### Chapter 2: Lexical Analysis
+* _page 33_
+   
+   Figure 2.3, the transition from the start state to the id state should
+   not have digit.
+
+* _page 45_
+
+   The figure at the top of the page should not have state 5 as a final
+   state.
+
 * _page 56_
 
    The code below is missing a left curly bracket before `commentDepth -= 1`:
@@ -13,6 +28,9 @@
        { commentDepth -= 1;
          SwitchTo( commentDepth == 0 ? DEFAULT : COMMENT ); } }
    ```
+***
+
+### Chapter 3: Parsing
 * _page 89_
 
    The sentence starting with "In the second iteration (`i = 1, j = 2`), the rule ..."
@@ -20,7 +38,12 @@
    Should be -
    
    "In the second iteration (`i = 2, j = 1`), the rule ..."
+***
 
+### Chapter 4: Type Checking
+***
+
+### Chapter 5: JVM Code Generation
 * _page 173_
 
    The code `output.addClass(mods, "Square", "java/lang/Object", false);` is missing
@@ -29,8 +52,9 @@
    Should be - 
 
    `output.addClass(mods, "Square", "java/lang/Object", null, false);` and
-   the bullet point change:
+   the bullet point addition:
    "`null` indicates that the class has no direct super interfaces, and"
+   along with removing the ", and" for the super class bullet point
 
 * _page 194_
 
@@ -41,7 +65,9 @@
        i = i - 1;
    } while (i > 0);
    ```
+***
 
+### Chapter 6: Translating JVM Code to MIPS Code
 * _page 226_
 
    The sentence starting with "The `i` and `j` must be tested to make sure each is greater
@@ -58,7 +84,9 @@
    Should be -
 
    "The method `hirToLir()` iterates through ..."
+***
 
+### Chapter 7: Register Allocation
 * _page 253_
 
    Algorithm 7.3 with the line `intervals[r].addOrExtendRange(blockFrom, blockRange);`
@@ -66,6 +94,17 @@
    Should be - 
 
    `intervals[r].addOrExtendRange(blockFrom, blockTo);`
+***
+
+### Chapter 8: Celebrity Compilers
+***
+
+### Appendix
+
+* _page 308_
+
+   The literals for float are missing a hyphen for the first line and
+   the second line should be `. (0-9) [(e|E) [+|-] (0-9) {0-9}] [f|F]`.
 
 * _page 310_
 
@@ -82,6 +121,18 @@
    Should be -
    
    `arrayInitializer ::= { [ variableInitializer {, variableInitializer} [,] ] }`
+
+* _page 312_
+
+   Level 5 should not have curly brackets.
+
+   Should be -
+
+   ```
+   relationalExpression ::= shiftExpression
+                            [(< | > | <= | >=) shiftExpression
+                            | instanceof referenceType]
+   ```
 
 * _page 326_
 
