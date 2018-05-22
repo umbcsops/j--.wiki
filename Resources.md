@@ -1,11 +1,11 @@
-### Downloads
+**Downloads**
 
 * [J2SE](http://www.java.com/en/download/manual.jsp)
 * [Ant](http://ant.apache.org/bindownload.cgi)
 * [Eclipse](http://www.eclipse.org/downloads/)
 * [SPIM](https://sourceforge.net/projects/spimsimulator/files/)
 
-### Documentation
+**Documentation**
 
 * [The Java Language Specification, Java SE 8 Edition][JLS]
 * [The Java Virtual Machine Specification, Java SE 8 Edition][JVMS]
