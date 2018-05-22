@@ -16,7 +16,7 @@ line 459 and line 460 in `build.xml`.
 
 ## Description of the book
 
-**Features**
+### Features
 
 * Presents a hands-on introduction to compiler construction, Java technology, and
   software engineering principles
@@ -27,7 +27,7 @@ line 459 and line 460 in `build.xml`.
   re-factor code, and create new code
 * Provides fully documented Java code for the accompanying _j--_ compiler
 
-**Summary**
+### Summary
 
 Immersing students in Java and the Java Virtual Machine (JVM), Introduction to Compiler Construction in a Java World enables a deep understanding of the Java programming language and its implementation. The text focuses on design, organization, and testing, helping students learn good software engineering skills and become better programmers.
 
