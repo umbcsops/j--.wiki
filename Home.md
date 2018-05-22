@@ -1,4 +1,4 @@
-<img src="https://github.com/umbcsops/j--/wiki/imgs/cover_large.jpg" align=left alt="textbook cover" height=271px width=181px>
+<img src="https://github.com/umbcsops/j--/wiki/imgs/cover_large.jpg" align=left alt="textbook cover" height=278px width=183px>
 <br>
 
 **Note: Java Documentation and Java2HTML will no longer be hosted once the old site closes.**
