@@ -1,8 +1,5 @@
 # **New list**
 
-### Chapter 1: Compilation
-***
-
 ### Chapter 2: Lexical Analysis
 * _page 33_
    
@@ -38,9 +35,6 @@
    Should be -
    
    "In the second iteration (`i = 2, j = 1`), the rule ..."
-***
-
-### Chapter 4: Type Checking
 ***
 
 ### Chapter 5: JVM Code Generation
@@ -96,9 +90,6 @@
    `intervals[r].addOrExtendRange(blockFrom, blockTo);`
 ***
 
-### Chapter 8: Celebrity Compilers
-***
-
 ### Appendix
 
 * _page 308_
@@ -146,3 +137,4 @@
    end of where the exception handler should be active exclusively, ..."
 
 # **Old list**
+[Download PDF](https://github.com/umbcsops/j--/wiki/pdfs/errata.pdf)
