@@ -1,4 +1,5 @@
-<img src="https://github.com/umbcsops/j--/wiki/imgs/cover_large.jpg" align=left alt="textbook cover" height=271px width=183px>
+<img src="https://github.com/umbcsops/j--/wiki/imgs/cover_large.jpg" align=left alt="textbook cover" height=280px width=183px>
+<br>
 
 **Note: Java Documentation and Java2HTML will no longer be hosted once the old site closes.**
 
@@ -12,7 +13,6 @@ To get the fully-documented Java code for the compiler run `ant javadoc` and `an
 If you want to keep the documentation from being cleaned by Ant (`ant clean`) comment out
 line 459 and line 460 in `build.xml`.
 
-<br>
 <br>
 
 ## Description of the book
