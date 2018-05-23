@@ -2,15 +2,16 @@
 
 * [Home][home]
 * [Errata][errata]
-  * [Chapter 2: Lexical Analysis][Ch2]
-  * [Chaprer 3: Parsing][Ch3]
-  * [Chapter 5: JVM Code Generation][Ch5]
-  * [Chapter 6: Translating JVM to MIPS Code][Ch6]
-  * [Chapter 7: Register Allocation][Ch7]
+  * [Ch. 2: Lexical Analysis][Ch2]
+  * [Ch. 3: Parsing][Ch3]
+  * [Ch. 5: JVM Code Generation][Ch5]
+  * [Ch. 6: Translating JVM to MIPS Code][Ch6]
+  * [Ch. 7: Register Allocation][Ch7]
   * [Appendix](https://github.com/umbcsops/j--/wiki/Errata#appendix)
-* [Table of Contents](https://github.com/umbcsops/j--/wiki/pdfs/ToC.pdf)
-* [Preface](https://github.com/umbcsops/j--/wiki/pdfs/Preface.pdf)
-* [Chapter 1](https://github.com/umbcsops/j--/wiki/pdfs/Chapter-1.pdf)
+  * [Old Errata (PDF)](https://github.com/umbcsops/j--/wiki/pdfs/errata.pdf)
+* [Table of Contents (PDF)](https://github.com/umbcsops/j--/wiki/pdfs/ToC.pdf)
+* [Preface (PDF)](https://github.com/umbcsops/j--/wiki/pdfs/Preface.pdf)
+* [Chapter 1 (PDF)](https://github.com/umbcsops/j--/wiki/pdfs/Chapter-1.pdf)
 * [CRC Press](http://www.crcpress.com/product/isbn/9781439860885)
 * [Amazon](https://www.amazon.com/Introduction-Compiler-Construction-Java-World/dp/1439860882)
 
