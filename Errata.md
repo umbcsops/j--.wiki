@@ -1,4 +1,4 @@
-# **New list**
+This errata page contains new errors found in the book. For the errata list from the old site refer to the sidebar (Old Errata (PDF)) for the download of the PDF. If you find any additional errors please let us know by making an issue and using the label "Book Error".
 
 ### Chapter 2: Lexical Analysis
 * _page 33_
@@ -135,6 +135,3 @@
    "An exception handler to code a try-catch-finally block ... where `startLabel` marks
    the beginning of where the exception handler should be active, `endLabel` marks the
    end of where the exception handler should be active exclusively, ..."
-
-# **Old list**
-[Download PDF](https://github.com/umbcsops/j--/wiki/pdfs/errata.pdf)
