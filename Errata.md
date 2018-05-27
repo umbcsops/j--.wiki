@@ -1,3 +1,4 @@
+<a name="top"/>
 This errata page contains new errors found in the book. For the errata list from
 the old site refer to the (Old Errata (PDF)) for the download of the PDF.
 If you find any additional errors please let us know by making an issue and using
@@ -5,13 +6,13 @@ the label "Book Error".
 
 ## Contents
 
-1. [Ch. 2: Lexical Analysis][Ch2]
-2. [Ch. 3: Parsing][Ch3]
-3. [Ch. 5: JVM Code Generation][Ch5]
-4. [Ch. 6: Translating JVM to MIPS Code][Ch6]
-5. [Ch. 7: Register Allocation][Ch7]
-6. [Appendix](https://github.com/umbcsops/j--/wiki/Errata#appendix)
-7. [Old Errata (PDF)](https://github.com/umbcsops/j--/wiki/pdfs/errata.pdf)
+* [Ch. 2: Lexical Analysis][Ch2]
+* [Ch. 3: Parsing][Ch3]
+* [Ch. 5: JVM Code Generation][Ch5]
+* [Ch. 6: Translating JVM to MIPS Code][Ch6]
+* [Ch. 7: Register Allocation][Ch7]
+* [Appendix](https://github.com/umbcsops/j--/wiki/Errata#appendix)
+* [Old Errata (PDF)](https://github.com/umbcsops/j--/wiki/pdfs/errata.pdf)
 
 [Ch2]: https://github.com/umbcsops/j--/wiki/Errata#chapter-2-lexical-analysis
 [Ch3]: https://github.com/umbcsops/j--/wiki/Errata#chapter-3-parsing
@@ -47,7 +48,7 @@ the label "Book Error".
          SwitchTo( commentDepth == 0 ? DEFAULT : COMMENT ); } }
    ```
 
-[Back to top](https://github.com/umbcsops/j--/wiki/Errata/#top)
+[Back to top](#top)
 ***
 
 ### Chapter 3: Parsing
@@ -59,7 +60,7 @@ the label "Book Error".
    
    "In the second iteration (`i = 2, j = 1`), the rule ..."
 
-[Back to top](https://github.com/umbcsops/j--/wiki/Errata/#top)
+[Back to top](#top)
 ***
 
 ### Chapter 5: JVM Code Generation
@@ -85,7 +86,7 @@ the label "Book Error".
    } while (i > 0);
    ```
 
-[Back to top](https://github.com/umbcsops/j--/wiki/Errata/#top)
+[Back to top](#top)
 ***
 
 ### Chapter 6: Translating JVM Code to MIPS Code
@@ -106,7 +107,7 @@ the label "Book Error".
 
    "The method `hirToLir()` iterates through ..."
 
-[Back to top](https://github.com/umbcsops/j--/wiki/Errata/#top)
+[Back to top](#top)
 ***
 
 ### Chapter 7: Register Allocation
@@ -118,7 +119,7 @@ the label "Book Error".
 
    `intervals[r].addOrExtendRange(blockFrom, blockTo);`
 
-[Back to top](https://github.com/umbcsops/j--/wiki/Errata/#top)
+[Back to top](#top)
 ***
 
 ### Appendix
@@ -167,4 +168,4 @@ the label "Book Error".
    the beginning of where the exception handler should be active, `endLabel` marks the
    end of where the exception handler should be active exclusively, ..."
 
-[Back to top](https://github.com/umbcsops/j--/wiki/Errata/#top)
+[Back to top](#top)
