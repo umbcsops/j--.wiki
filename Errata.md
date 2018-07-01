@@ -23,6 +23,20 @@ the label "Book Error".
 ***
 
 ### Chapter 2: Lexical Analysis
+
+* _page 29_
+
+   The sequence of tokens has extra brackets, which are highlighted as code below. 
+   The old sequence: 
+
+   package, pass, ;, import, java, ., lang, ., System, ;,
+   public, class, Factorial, {,
+   
+   public, static, int, factorial, (, int, n, ), {,
+   if, (, n, <=, 0, ), `}`, return, 1, ;, else, return, n, *, factorial, (, n, -, 1, ), `}`, ;, },
+   public, static, void, main, (, String, [, ], args, ), `}`, {, int, x, =, n, ;, System, ., out,
+   ., println, (, x, +, "! = ", +, factorial, (, x, ), ), `}`, ;, }, static, int, n, =, 5, ;, }
+
 * _page 33_
    
    Figure 2.3, the transition from the start state to the id state should
