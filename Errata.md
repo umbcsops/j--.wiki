@@ -26,8 +26,7 @@ the label "Book Error".
 
 * _page 29_
 
-   The sequence of tokens has extra brackets, which are highlighted as code below. 
-   The old sequence: 
+   The sequence of tokens has extra brackets, which are highlighted as code below.
 
    package, pass, ;, import, java, ., lang, ., System, ;,
    public, class, Factorial, {,
