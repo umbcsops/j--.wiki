@@ -9,8 +9,8 @@ book can find information about its contents and get an up-to-date list of known
 the text.
 
 To get the fully-documented Java code for the compiler run `ant javadoc` and `ant j2h`.
-If you want to keep the documentation from being cleaned by Ant (`ant clean`) comment out
-line 459 and line 460 in `build.xml`.
+If you want to keep the documentation from being cleaned by Apache Ant (`ant clean`) comment
+out line 459 and line 460 in `build.xml`.
 
 <br>
 
@@ -29,8 +29,20 @@ line 459 and line 460 in `build.xml`.
 
 ### Summary
 
-Immersing students in Java and the Java Virtual Machine (JVM), Introduction to Compiler Construction in a Java World enables a deep understanding of the Java programming language and its implementation. The text focuses on design, organization, and testing, helping students learn good software engineering skills and become better programmers.
+Immersing students in Java and the Java Virtual Machine (JVM), 
+_Introduction to Compiler Construction in a Java World_ enables a deep understanding
+of the Java programming language and its implementation. The text focuses on design,
+organization, and testing, helping students learn good software engineering skills and
+become better programmers.
 
-The book covers all of the standard compiler topics, including lexical analysis, parsing, abstract syntax trees, semantic analysis, code generation, and register allocation. The authors also demonstrate how JVM code can be translated to a register machine, specifically the MIPS architecture. In addition, they discuss recent strategies, such as just-in-time compiling and hotspot compiling, and present an overview of leading commercial compilers. Each chapter includes a mix of written exercises and programming projects.
+The book covers all of the standard compiler topics, including lexical analysis, parsing,
+abstract syntax trees, semantic analysis, code generation, and register allocation. The
+authors also demonstrate how JVM code can be translated to a register machine, specifically
+the MIPS architecture. In addition, they discuss recent strategies, such as just-in-time
+compiling and hotspot compiling, and present an overview of leading commercial compilers.
+Each chapter includes a mix of written exercises and programming projects.
 
-By working with and extending a real, functional compiler, students develop a hands-on appreciation of how compilers work, how to write compilers, and how the Java language behaves. They also get invaluable practice working with a non-trivial Java program of more than 30,000 lines of code.
+By working with and extending a real, functional compiler, students develop a hands-on
+appreciation of how compilers work, how to write compilers, and how the Java language behaves.
+They also get invaluable practice working with a non-trivial Java program of more than 30,000 lines
+of code.
