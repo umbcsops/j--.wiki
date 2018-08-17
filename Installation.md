@@ -1,16 +1,31 @@
 ## Setting Up _j--_ for Command-Line Execution
 
-* Unpack `j--.zip` into some folder. We will refer to this folder as `$j`.
-  Configure the environment variable PATH to include `$j/j--/bin`.
+1. Go to the [release page](https://github.com/umbcsops/j--/releases) of the
+   GitHub repository and pick one of the assets to download.
 
-* Install [J2SE 8](https://www.java.com/en/download/manual.jsp) or later
-  and configure the environment variable `PATH` to include the path to the
-  Java binaries. For example, on Windows, `PATH` might include 
-  `C:\Program Files\Java\jdk1.8.0\bin`.
+2. Unpack the zip or tar.gz file into some folder. We will refer to this
+   folder as `$j`. **If you clicked on "source code (zip)" or**
+   **"source code (tar.gz)" rename the unpacked folder to "j--" before**
+   **continuing.**
 
-* Install Ant 1.8.2 or later, set the environment variable `ANT_HOME` to
-  point to the folder where it is installed, and configure environment variable
-  `PATH` to include `$ANT_HOME/bin`.
+3. Configure the environment variable PATH to include `$j/j--/bin`.
+   Verify that you have configured the PATH variable correctly by typing in the
+   command prompt `j--` and this should work in any directory.
+
+4. Install [J2SE 8](https://www.java.com/en/download/manual.jsp) or later
+   and configure the environment variable `PATH` to include the path to the
+   Java binaries. For example, on Windows, `PATH` might include
+   `C:\Program Files\Java\jdk1.8.0\bin`.
+
+5. Install Ant 1.8.2 or later, set the environment variable `ANT_HOME` to
+   point to the folder where it is installed, and configure environment variable
+   `PATH` to include `$ANT_HOME/bin`.
+
+6. Test that your installation is correct by running:
+
+```
+$j/j--> ant
+```
 
 You are now ready to work with _j--_ compiler. To compile and test the compiler
 using Ant, execute the appropriate Ant target as follows:
