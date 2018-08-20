@@ -10,16 +10,18 @@
 
 3. Configure the environment variable PATH to include `$j/j--/bin`.
    Verify that you have configured the PATH variable correctly by typing in the
-   command prompt `j--` and this should work in any directory.
+   command prompt `j--` and this should work in any directory. If you see
+   "command not found" then make sure the `PATH` is correct and that the
+   permissions within the bin folder are executable.
 
 4. Install [J2SE 8](https://www.java.com/en/download/manual.jsp) or later
    and configure the environment variable `PATH` to include the path to the
    Java binaries. For example, on Windows, `PATH` might include
    `C:\Program Files\Java\jdk1.8.0\bin`.
 
-5. Install Ant 1.8.2 or later, set the environment variable `ANT_HOME` to
-   point to the folder where it is installed, and configure environment variable
-   `PATH` to include `$ANT_HOME/bin`.
+5. Install [Ant 1.8.2](http://ant.apache.org/bindownload.cgi) or later, set the
+   environment variable `ANT_HOME` to point to the folder where it is installed,
+   and configure environment variable `PATH` to include `$ANT_HOME/bin`.
 
 6. Test that your installation is correct by running:
 
