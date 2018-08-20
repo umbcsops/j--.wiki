@@ -27,8 +27,8 @@
 $j/j--> ant
 ```
 
-You are now ready to work with _j--_ compiler. To compile and test the compiler
-using Ant, execute the appropriate Ant target as follows:
+You are now ready to work with the _j--_ compiler. To compile and test the compiler
+using Apache Ant, execute the appropriate Ant target as follows:
 
 ```
 $j/j--> ant <target>
@@ -59,13 +59,13 @@ The full command-line syntax for the `j--` script is as follows:
 
 ```
 Usage: j-- <options> <source file>
-where possible options include:
-  -t Only tokenize input and print tokens to STDOUT
-  -p Only parse input and print AST to STDOUT
+Where possible options include:
+  -t  Only tokenize input and print tokens to STDOUT
+  -p  Only parse input and print AST to STDOUT
   -pa Only parse and pre-analyze input and print AST to STDOUT
-  -a Only parse, pre-analyze, and analyze input and print AST to STDOUT
-  -s <naive|linear|graph> Generate SPIM code
-  -r <num> Max. physical registers (1-18) available for allocation; default = 8
-  -d <dir> Specify where to place output files; default = .
+  -a  Only parse, pre-analyze, and analyze input and print AST to STDOUT
+  -s  <naive|linear|graph> Generate SPIM code
+  -r  <num> Max. physical registers (1-18) available for allocation; default = 8
+  -d  <dir> Specify where to place output files; default = .
 ```
 
