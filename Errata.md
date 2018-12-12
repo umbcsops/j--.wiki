@@ -103,6 +103,11 @@ the label "Book Error".
 ***
 
 ### Chapter 6: Translating JVM Code to MIPS Code
+* _page 225_
+
+   In the Lifting Loop Invariant Code section, both code blocks have an extra semicolon in the
+   line `j = j + 1`.
+
 * _page 226_
 
    The sentence starting with "The `i` and `j` must be tested to make sure each is greater
