@@ -137,6 +137,10 @@ the label "Book Error".
 
    `intervals[r].addOrExtendRange(blockFrom, blockTo);`
 
+* _page 273_
+
+   The adjacency matrix has 1 typo for i = V36, j = V34. This should be true instead of false.
+
 [Back to top](#top)
 ***
 
