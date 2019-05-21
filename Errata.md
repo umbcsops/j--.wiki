@@ -137,6 +137,12 @@ the label "Book Error".
 
    `intervals[r].addOrExtendRange(blockFrom, blockTo);`
 
+* _page 271_
+
+   The stack should be -
+
+   V32, V35, V36, V38, V33, V34, V37
+
 * _page 273_
 
    The adjacency matrix has 1 typo for i = V36, j = V34. This should be true instead of false.
